@@ -1,17 +1,23 @@
 {
-  "updatedAt": "2026-12-05T17:38:42+00:00",
+  "updatedAt": "2026-12-05T23:40:29+00:00",
   "urls": [
+    {
+      "url": "https://www.weather.gov/images/ctp/WxStory/WeatherStory1.png",
+      "content_hash": null,
+      "etag": null,
+      "last_modified": "Sat, 05 Dec 2026 21:26:30 GMT"
+    },
     {
       "url": "https://www.weather.gov/images/ctp/WxStory/WeatherStory3.png",
       "content_hash": null,
       "etag": null,
-      "last_modified": "Sat, 05 Dec 2026 13:56:25 GMT"
+      "last_modified": "Sat, 05 Dec 2026 21:26:29 GMT"
     },
     {
       "url": "https://www.weather.gov/images/ctp/WxStory/WeatherStory5.png",
       "content_hash": null,
       "etag": null,
-      "last_modified": "Sat, 05 Dec 2026 13:56:25 GMT"
+      "last_modified": "Sat, 05 Dec 2026 21:26:30 GMT"
     }
   ]
 }
