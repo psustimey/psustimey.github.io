@@ -1,11 +1,17 @@
 {
-  "updatedAt": "2026-12-09T14:00:31+00:00",
+  "updatedAt": "2026-12-10T05:22:29+00:00",
   "urls": [
     {
       "url": "https://www.weather.gov/images/ctp/WxStory/WeatherStory3.png",
       "content_hash": null,
       "etag": null,
       "last_modified": "Wed, 09 Dec 2026 07:02:40 GMT"
+    },
+    {
+      "url": "https://www.weather.gov/images/ctp/WxStory/WeatherStory5.png",
+      "content_hash": null,
+      "etag": null,
+      "last_modified": "Wed, 09 Dec 2026 21:54:46 GMT"
     }
   ]
 }
